@@ -12,7 +12,6 @@ import org.junit.runner.RunWith;
         threads = 1,
         runLevel = CourgetteRunLevel.SCENARIO,
         rerunFailedScenarios = false,
-        showTestOutput = true,
         reportTargetDir = "build",
         environmentInfo = "browser=chrome; git_branch=master; project_info=Courgette-JVM is awesome!",
         cucumberOptions = @CucumberOptions(

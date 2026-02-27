@@ -6,11 +6,6 @@ import org.openqa.selenium.support.PageFactory;
 import utilities.Driver;
 
 public class HomePage {
-    /*
-    aut
-
-     */
-
     public HomePage(){
         PageFactory.initElements(Driver.getDriver(),this);
     }
@@ -23,9 +18,6 @@ public class HomePage {
 
     @FindBy(xpath = "//input[@id='L-UserNameField']")
     public WebElement emailTextBox;
-
-    @FindBy(xpath = "//input[@id='L-UserNameField']")
-    public WebElement usernameTextBox;
 
     @FindBy(xpath = "//input[@id='L-PasswordField']")
     public WebElement passwordTextBox;

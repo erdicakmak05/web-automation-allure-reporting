@@ -11,7 +11,6 @@ import org.junit.runner.RunWith;
 @CourgetteOptions(
         threads = 2,
         runLevel = CourgetteRunLevel.SCENARIO,
-        showTestOutput = true,
         reportTargetDir = "target",
         plugin = {CourgettePlugin.EXTENT_REPORTS},
         cucumberOptions = @CucumberOptions(

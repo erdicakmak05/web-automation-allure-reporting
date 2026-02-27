@@ -1,20 +1,20 @@
 @smoke @us01
-Feature: US1001 Positive login testi
+Feature: US1001 Positive Login Test
 
-  Scenario: TC01 Email ile Positive Login Testi
-    Given kullanici "URL" sayfasina gider
-    And kullanici giris yap linkine tiklar
-    Then kullanici mail olarak "ValidEmail" girer
-    And kullanici password olarak "ValidPassword" girer
-    And kullanici giris yap butonuna tiklar
-    Then kullanici basarili giris yaptigini test eder
-    And kullanici sayfayi kapatir
+  Scenario: TC01 Positive Login Test with Email
+    Given user navigates to "URL" page
+    And user clicks the login link
+    Then user enters "ValidEmail" as email
+    And user enters "ValidPassword" as password
+    And user clicks the login button
+    Then user verifies successful login
+    And user closes the page
 
-  Scenario: TC02 Username ile Positive Login Testi
-    Given kullanici "URL" sayfasina gider
-    And kullanici giris yap linkine tiklar
-    Then kullanici username olarak "ValidUsername" girer
-    #And kullanici password olarak "ValidPassword" girer
-    And kullanici giris yap butonuna tiklar
-    Then kullanici basarili giris yaptigini test eder
-    And kullanici sayfayi kapatir
+  Scenario: TC02 Positive Login Test with Username
+    Given user navigates to "URL" page
+    And user clicks the login link
+    Then user enters "ValidUsername" as username
+    #And user enters "ValidPassword" as password
+    And user clicks the login button
+    Then user verifies successful login
+    And user closes the page
